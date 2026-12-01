@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: muse2codex
+    env: docker
+    region: oregon
+    plan: free
+    envVars:
+      - key: API_KEY
+        value: sk-muse2codex-test
+      - key: MUSE2API_BASE_URL
+        value: https://earthquake-regulatory-sole-name.trycloudflare.com/v1
+      - key: MUSE2API_KEY
+        sync: false
